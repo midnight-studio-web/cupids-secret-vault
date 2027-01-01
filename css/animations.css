@@ -1,0 +1,5 @@
+/* float: hero art | tw: sparkles | fall: falling hearts | glow: Day 14 card */
+@keyframes float{50%{transform:translateY(-14px) rotate(6deg)}}
+@keyframes tw{50%{opacity:.1}}
+@keyframes glow{50%{box-shadow:0 0 46px #C6F80088}}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
